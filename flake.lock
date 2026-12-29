@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "edil": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795472349,
+        "narHash": "sha256-7AabI0V6jarhByGvIQLKDvDyrI++8hEp6KMZxFi12k0=",
+        "owner": "Quierounnombre",
+        "repo": "go-Edil",
+        "rev": "defb4843f1cfda5d1c0326af16d104d330904a38",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Quierounnombre",
+        "repo": "go-Edil",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "edil": "edil",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

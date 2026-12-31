@@ -1,3 +1,3 @@
-module github.com/Quierounnombre/md-Edil
+module mdedil
 
 go 1.26.3

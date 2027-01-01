@@ -11,7 +11,7 @@ func main() {
 		fmt.Fprintln(os.Stderr, "usage: md-edil FILE.md")
 		os.Exit(EXIT_CODE)
 	}
-path := os.Args[1]
+	path := os.Args[1]
 	src, err := os.ReadFile(path)
 	if err != nil {
 	}
